@@ -1,0 +1,920 @@
+{
+    "text": "Welche Stadt ist die Hauptstadt von Libyen?",
+    "options": [
+        "Bengasi",
+        "Misrata",
+        "Tripolis",
+        "Tobruk"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Asmara die Hauptstadt?",
+    "options": [
+        "Äthiopien",
+        "Somalia",
+        "Eritrea",
+        "Sudan"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Somalia?",
+    "options": [
+        "Hargeisa",
+        "Berbera",
+        "Mogadischu",
+        "Kismaayo"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Khartum?",
+    "options": [
+        "Südsudan",
+        "Ägypten",
+        "Äthiopien",
+        "Sudan"
+    ],
+    "correctAnswerIndex": 3
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Luxemburg?",
+    "options": [
+        "Esch-sur-Alzette",
+        "Differdingen",
+        "Luxemburg",
+        "Düdelingen"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Valletta die Hauptstadt?",
+    "options": [
+        "Zypern",
+        "Malta",
+        "Griechenland",
+        "Italien"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Wie heißt die Hauptstadt von Vatikanstadt?",
+    "options": [
+        "Rom",
+        "Vatikanstadt",
+        "Vatikan",
+        "Keine"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt San Marino?",
+    "options": [
+        "Italien",
+        "Frankreich",
+        "San Marino",
+        "Schweiz"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Monaco?",
+    "options": [
+        "Monte Carlo",
+        "Monaco",
+        "Fontvieille",
+        "La Condamine"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Von welchem Land ist Andorra la Vella die Hauptstadt?",
+    "options": [
+        "Spanien",
+        "Frankreich",
+        "Andorra",
+        "Portugal"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Liechtenstein?",
+    "options": [
+        "Schaan",
+        "Triesen",
+        "Vaduz",
+        "Balzers"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Podgorica?",
+    "options": [
+        "Serbien",
+        "Kroatien",
+        "Montenegro",
+        "Albanien"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Albanien?",
+    "options": [
+        "Durrës",
+        "Vlora",
+        "Tirana",
+        "Shkodra"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Skopje die Hauptstadt?",
+    "options": [
+        "Bulgarien",
+        "Serbien",
+        "Nordmazedonien",
+        "Albanien"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Slowakei?",
+    "options": [
+        "Košice",
+        "Bratislava",
+        "Prešov",
+        "Žilina"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Ljubljana?",
+    "options": [
+        "Kroatien",
+        "Österreich",
+        "Ungarn",
+        "Slowenien"
+    ],
+    "correctAnswerIndex": 3
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Zypern?",
+    "options": [
+        "Limassol",
+        "Larnaka",
+        "Nikosia",
+        "Paphos"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Bratislava die Hauptstadt?",
+    "options": [
+        "Tschechien",
+        "Slowakei",
+        "Slowenien",
+        "Ungarn"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Wie heißt die Hauptstadt von Jamaika?",
+    "options": [
+        "Montego Bay",
+        "Spanish Town",
+        "Kingston",
+        "Portmore"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Nassau?",
+    "options": [
+        "Kuba",
+        "Bahamas",
+        "Dominikanische Republik",
+        "Haiti"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Haiti?",
+    "options": [
+        "Cap-Haïtien",
+        "Les Cayes",
+        "Port-au-Prince",
+        "Jacmel"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Santo Domingo die Hauptstadt?",
+    "options": [
+        "Haiti",
+        "Dominikanische Republik",
+        "Puerto Rico",
+        "Kuba"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Wie heißt die Hauptstadt von Panama?",
+    "options": [
+        "Colón",
+        "David",
+        "Panama-Stadt",
+        "Santiago"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt San José?",
+    "options": [
+        "Nicaragua",
+        "Panama",
+        "Costa Rica",
+        "Honduras"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Nicaragua?",
+    "options": [
+        "León",
+        "Granada",
+        "Managua",
+        "Masaya"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Tegucigalpa die Hauptstadt?",
+    "options": [
+        "El Salvador",
+        "Guatemala",
+        "Honduras",
+        "Nicaragua"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Guatemala?",
+    "options": [
+        "Antigua",
+        "Quetzaltenango",
+        "Guatemala-Stadt",
+        "Escuintla"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt San Salvador?",
+    "options": [
+        "Guatemala",
+        "Honduras",
+        "Nicaragua",
+        "El Salvador"
+    ],
+    "correctAnswerIndex": 3
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Paraguay?",
+    "options": [
+        "Ciudad del Este",
+        "Encarnación",
+        "Asunción",
+        "Luque"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Montevideo die Hauptstadt?",
+    "options": [
+        "Argentinien",
+        "Brasilien",
+        "Uruguay",
+        "Paraguay"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Bolivien?",
+    "options": [
+        "La Paz",
+        "Santa Cruz",
+        "Sucre",
+        "Cochabamba"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Georgetown?",
+    "options": [
+        "Suriname",
+        "Guyana",
+        "Französisch-Guayana",
+        "Venezuela"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Suriname?",
+    "options": [
+        "Nieuw Nickerie",
+        "Moengo",
+        "Paramaribo",
+        "Albina"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Port of Spain die Hauptstadt?",
+    "options": [
+        "Grenada",
+        "Barbados",
+        "Trinidad und Tobago",
+        "St. Lucia"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Barbados?",
+    "options": [
+        "Speightstown",
+        "Bridgetown",
+        "Holetown",
+        "Oistins"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Roseau?",
+    "options": [
+        "Dominica",
+        "St. Lucia",
+        "St. Kitts und Nevis",
+        "Grenada"
+    ],
+    "correctAnswerIndex": 0
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von St. John’s?",
+    "options": [
+        "Antigua und Barbuda",
+        "Dominica",
+        "St. Kitts und Nevis",
+        "Grenada"
+    ],
+    "correctAnswerIndex": 0
+},
+{
+    "text": "Von welchem Land ist Castries die Hauptstadt?",
+    "options": [
+        "St. Vincent",
+        "St. Lucia",
+        "Grenada",
+        "Barbados"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Wie heißt die Hauptstadt von St. Kitts und Nevis?",
+    "options": [
+        "Charlestown",
+        "Basseterre",
+        "Sandy Point",
+        "Cayon"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Kingstown?",
+    "options": [
+        "St. Lucia",
+        "Grenada",
+        "St. Vincent und die Grenadinen",
+        "Dominica"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Grenada?",
+    "options": [
+        "Gouyave",
+        "Grenville",
+        "St. George’s",
+        "Victoria"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Suva die Hauptstadt?",
+    "options": [
+        "Samoa",
+        "Tonga",
+        "Fidschi",
+        "Vanuatu"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Samoa?",
+    "options": [
+        "Savai'i",
+        "Apia",
+        "Upolu",
+        "Pago Pago"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Nukuʻalofa?",
+    "options": [
+        "Fidschi",
+        "Samoa",
+        "Tonga",
+        "Tuvalu"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Vanuatu?",
+    "options": [
+        "Luganville",
+        "Port Vila",
+        "Isangel",
+        "Lakatoro"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Von welchem Land ist Tarawa die Hauptstadt?",
+    "options": [
+        "Kiribati",
+        "Nauru",
+        "Tuvalu",
+        "Marshallinseln"
+    ],
+    "correctAnswerIndex": 0
+},
+{
+    "text": "Wie heißt die Hauptstadt von Nauru?",
+    "options": [
+        "Denigomodu",
+        "Aiwo",
+        "Yaren",
+        "Boe"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Funafuti?",
+    "options": [
+        "Kiribati",
+        "Tuvalu",
+        "Nauru",
+        "Fidschi"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Marshallinseln?",
+    "options": [
+        "Ebeye",
+        "Jaluit",
+        "Majuro",
+        "Wotje"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Palikir die Hauptstadt?",
+    "options": [
+        "Palau",
+        "Mikronesien",
+        "Marshallinseln",
+        "Nauru"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Wie heißt die Hauptstadt von Palau?",
+    "options": [
+        "Koror",
+        "Ngerulmud",
+        "Melekeok",
+        "Airai"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Port Moresby?",
+    "options": [
+        "Salomonen",
+        "Fidschi",
+        "Papua-Neuguinea",
+        "Vanuatu"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Salomonen?",
+    "options": [
+        "Gizo",
+        "Auki",
+        "Honiara",
+        "Tulagi"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Malé die Hauptstadt?",
+    "options": [
+        "Seychellen",
+        "Mauritius",
+        "Malediven",
+        "Komoren"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Seychellen?",
+    "options": [
+        "Victoria",
+        "Beau Vallon",
+        "Anse Royale",
+        "La Digue"
+    ],
+    "correctAnswerIndex": 0
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Port Louis?",
+    "options": [
+        "Seychellen",
+        "Mauritius",
+        "Madagaskar",
+        "Komoren"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Komoren?",
+    "options": [
+        "Mutsamudu",
+        "Moroni",
+        "Fomboni",
+        "Domoni"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Von welchem Land ist Praia die Hauptstadt?",
+    "options": [
+        "São Tomé und Príncipe",
+        "Kap Verde",
+        "Guinea-Bissau",
+        "Äquatorialguinea"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Wie heißt die Hauptstadt von São Tomé und Príncipe?",
+    "options": [
+        "Santo António",
+        "São Tomé",
+        "Neves",
+        "Santana"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Bissau?",
+    "options": [
+        "Guinea",
+        "Guinea-Bissau",
+        "Gambia",
+        "Senegal"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Guinea?",
+    "options": [
+        "Labé",
+        "Kankan",
+        "Conakry",
+        "Kindia"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Banjul die Hauptstadt?",
+    "options": [
+        "Senegal",
+        "Guinea-Bissau",
+        "Gambia",
+        "Sierra Leone"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Sierra Leone?",
+    "options": [
+        "Bo",
+        "Kenema",
+        "Freetown",
+        "Makeni"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Monrovia?",
+    "options": [
+        "Sierra Leone",
+        "Liberia",
+        "Elfenbeinküste",
+        "Guinea"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Elfenbeinküste?",
+    "options": [
+        "Abidjan",
+        "Bouaké",
+        "Yamoussoukro",
+        "Daloa"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Porto-Novo die Hauptstadt?",
+    "options": [
+        "Togo",
+        "Benin",
+        "Nigeria",
+        "Ghana"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Wie heißt die Hauptstadt von Togo?",
+    "options": [
+        "Kara",
+        "Sokodé",
+        "Lomé",
+        "Atakpamé"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Ouagadougou?",
+    "options": [
+        "Mali",
+        "Niger",
+        "Burkina Faso",
+        "Benin"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Niger?",
+    "options": [
+        "Agadez",
+        "Zinder",
+        "Niamey",
+        "Maradi"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Nouakchott die Hauptstadt?",
+    "options": [
+        "Mali",
+        "Mauretanien",
+        "Senegal",
+        "Algerien"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Wie heißt die Hauptstadt von Tschad?",
+    "options": [
+        "Moundou",
+        "Sarh",
+        "N’Djamena",
+        "Abéché"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Bangui?",
+    "options": [
+        "Kamerun",
+        "Zentralafrikanische Republik",
+        "Kongo",
+        "Tschad"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Kongo, Republik?",
+    "options": [
+        "Pointe-Noire",
+        "Dolisie",
+        "Brazzaville",
+        "Kayes"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Gitega die Hauptstadt?",
+    "options": [
+        "Ruanda",
+        "Burundi",
+        "Uganda",
+        "Kongo"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Wie heißt die Hauptstadt von Ruanda?",
+    "options": [
+        "Butare",
+        "Gisenyi",
+        "Kigali",
+        "Ruhengeri"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Kampala?",
+    "options": [
+        "Kenia",
+        "Ruanda",
+        "Uganda",
+        "Tansania"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Juba?",
+    "options": [
+        "Südsudan",
+        "Sudan",
+        "Äthiopien",
+        "Uganda"
+    ],
+    "correctAnswerIndex": 0
+},
+{
+    "text": "Von welchem Land ist Dschibuti die Hauptstadt?",
+    "options": [
+        "Somalia",
+        "Eritrea",
+        "Äthiopien",
+        "Dschibuti"
+    ],
+    "correctAnswerIndex": 3
+},
+{
+    "text": "Wie heißt die Hauptstadt von Botsuana?",
+    "options": [
+        "Francistown",
+        "Maun",
+        "Gaborone",
+        "Molepolole"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Maseru?",
+    "options": [
+        "Südafrika",
+        "Lesotho",
+        "Eswatini",
+        "Namibia"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Eswatini?",
+    "options": [
+        "Manzini",
+        "Big Bend",
+        "Mbabane",
+        "Nhlangano"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Lilongwe die Hauptstadt?",
+    "options": [
+        "Sambia",
+        "Malawi",
+        "Mosambik",
+        "Tansania"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Wie heißt die Hauptstadt von Sambia?",
+    "options": [
+        "Ndola",
+        "Kitwe",
+        "Lusaka",
+        "Kabwe"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Dili?",
+    "options": [
+        "Indonesien",
+        "Osttimor",
+        "Papua-Neuguinea",
+        "Philippinen"
+    ],
+    "correctAnswerIndex": 1
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Bhutan?",
+    "options": [
+        "Paro",
+        "Punakha",
+        "Thimphu",
+        "Wangdue"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Naypyidaw die Hauptstadt?",
+    "options": [
+        "Thailand",
+        "Laos",
+        "Myanmar",
+        "Kambodscha"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Vientiane?",
+    "options": [
+        "Laos",
+        "Thailand",
+        "Kambodscha",
+        "Vietnam"
+    ],
+    "correctAnswerIndex": 0
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Phnom Penh?",
+    "options": [
+        "Thailand",
+        "Laos",
+        "Vietnam",
+        "Kambodscha"
+    ],
+    "correctAnswerIndex": 3
+},
+{
+    "text": "Welche Stadt ist die Hauptstadt von Tadschikistan?",
+    "options": [
+        "Chodschand",
+        "Bochtar",
+        "Duschanbe",
+        "Kulob"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Von welchem Land ist Bischkek die Hauptstadt?",
+    "options": [
+        "Usbekistan",
+        "Kasachstan",
+        "Kirgisistan",
+        "Turkmenistan"
+    ],
+    "correctAnswerIndex": 2
+},
+{
+    "text": "Wie heißt die Hauptstadt von Aşgabat?",
+    "options": [
+        "Turkmenistan",
+        "Kirgisistan",
+        "Usbekistan",
+        "Kasachstan"
+    ],
+    "correctAnswerIndex": 0
+},
+{
+    "text": "In welchem Land liegt die Hauptstadt Malabo?",
+    "options": [
+        "Kamerun",
+        "Gabun",
+        "Äquatorialguinea",
+        "Kongo"
+    ],
+    "correctAnswerIndex": 2
+}
